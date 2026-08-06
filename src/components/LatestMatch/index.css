@@ -1,0 +1,12 @@
+.latest-match {
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  background-color: #0f172a;
+  padding: 15px;
+  margin: 20px 0;
+}
+
+.latest-logo {
+  width: 100px;
+}
